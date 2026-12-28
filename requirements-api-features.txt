@@ -1,0 +1,4 @@
+# Lightweight document-upload dependencies.
+openpyxl
+python-multipart
+pypdf
